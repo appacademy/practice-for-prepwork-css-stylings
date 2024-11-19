@@ -1,37 +1,38 @@
 h1 {
-    font-size: ;
-    font-family: ;
-    padding: ;
-    margin: ;
-    font-weight: ;
-    text-decoration: ;
-    color: ;
-    background-color: ;
+    font-size: 40px;
+    font-family: 'Arial', sans-serif;
+    padding: 10px;
+    margin: 20px 0;
+    font-weight: bold;
+    text-decoration: underline;
+    color: #333;
+    background-color: #f0f0f0;
+    text-align: center;
 }
 
 h2 {
-    font-size: ;
-    font-family: ;
-    padding: ;
-    margin: ;
-    font-weight: ;
-    color: ;
-    background-color: ;
+    font-size: 20px;
+    font-family: 'Georgia', serif;
+    padding: 10px;
+    margin: 10px 0;
+    font-weight: bold;
+    color: #333;
+    background-color: #e0e0e0;
 }
 
 p {
-    font-family: ;
-    font-size: ;
-    padding: ;
-    margin: ;
-    color: ;
-    background-color: ;
+    font-family: 'Times New Roman', serif;
+    font-size: 16px;
+    padding: 5px;
+    margin: 10px 0;
+    color: #666;
+    background-color: #f9f9f9;
 }
 
 .logo {
     background-size: cover;
-    background-image: url();
-    background-color: ;
-    height: ;
-    width: ;
+    background-image: url(https://appacademy.github.io/styleguide/assets/logo/logo-emblem-black-1000.png);
+    background-color: #fff;
+    height: 100px;
+    width: 100px;
 }
