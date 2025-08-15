@@ -1,37 +1,120 @@
+/* Import stylish webfonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Montserrat:wght@400;700&display=swap');
+
+/* General dark page styling */
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    background-color: #121212; /* dark background */
+    color: #e0e0e0; /* uniform light text */
+    margin: 0;
+    padding: 0;
+}
+
+/* Header section styling */
+header {
+    background-color: #ffffff; /* white header background */
+    padding: 60px 40px; /* spacing inside header */
+    text-align: center;
+}
+
+/* Headings in header */
+header h1, header h2 {
+    font-family: 'Montserrat', sans-serif;
+    color: #ee1818; /* bright red text */
+    margin: 0;
+}
+
+/* Blog layout with gutters */
+main {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 50px 80px; /* generous padding left/right */
+    background-color: #1e1e1e; /* slightly lighter than body */
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+}
+
+/* Headings inside main content */
 h1 {
-    font-size: ;
-    font-family: ;
-    padding: ;
-    margin: ;
-    font-weight: ;
-    text-decoration: ;
-    color: ;
-    background-color: ;
+    font-family: 'Montserrat', sans-serif;
+    color: #ee1818; /* bright red for headings */
+    font-size: 4.8em; /* larger font for boldness */
+    font-weight: 900; /* extra bold */
+    text-transform: uppercase; /* all caps */
+    padding-bottom: 20px; /* space under h1 */
+    border-bottom: 3px solid #ee1818;
+    margin-bottom: 35px; /* space below h1 */
 }
 
 h2 {
-    font-size: ;
-    font-family: ;
-    padding: ;
-    margin: ;
-    font-weight: ;
-    color: ;
-    background-color: ;
+    font-family: 'Montserrat', sans-serif;
+    color: #ee1818; /* bright red */
+    font-size: 2.8em;
+    font-weight: 700;
+    text-transform: uppercase; /* all caps */
+    text-align: center; /* center h2 */
+    padding-top: 15px;
+    padding-bottom: 15px;
+    margin-top: 40px;
+    margin-bottom: 25px;
 }
 
+/* Paragraphs */
 p {
-    font-family: ;
-    font-size: ;
-    padding: ;
-    margin: ;
-    color: ;
-    background-color: ;
+    font-size: 1.1em;
+    color: #e0e0e0; /* same as body text */
+    margin: 0 100px 30px 100px; /* more space from left & right edges */
+    line-height: 1.8; /* better readability */
 }
 
-.logo {
-    background-size: cover;
-    background-image: url();
-    background-color: ;
-    height: ;
-    width: ;
+/* Italicize all quotes */
+q {
+    font-style: italic;
+    color: #e0e0e0; /* uniform with paragraph */
+}
+
+/* Highlight strong text */
+p strong {
+    color: #e74c3c; /* red accent */
+}
+
+/* Optional: headings hover effect */
+h1:hover, h2:hover {
+    color: #ff4c4c; /* slightly lighter red on hover */
+    cursor: default;
+    transition: color 0.3s ease;
+}
+
+/* Footer styling */
+footer {
+    background-color: #ee1818; /* bright red footer */
+    color: #000000; /* black text */
+    text-align: center;
+    padding: 60px 40px; /* spacing inside footer */
+    border-top: 1px solid #ccc;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 40px;
+}
+
+/* Footer logo */
+footer .logo {
+    background-image: url('https://appacademy.github.io/styleguide/assets/logo/logo-emblem-black-1000.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 120px;
+    width: 120px;
+}
+
+/* Footer text */
+footer p {
+    color: #000000;
+    font-family: 'Roboto', sans-serif;
+    font-size: 1em;
+    margin: 0;
 }
